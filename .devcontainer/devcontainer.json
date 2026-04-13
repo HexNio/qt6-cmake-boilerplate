@@ -1,0 +1,32 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/cpp
+{
+	"name": "C++ DevContainer",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"mounts": [
+		"source=${localEnv:HOME}${localEnv:USERPROFILE}/.opencode,target=/home/ubuntu/.opencode,type=bind",
+		"source=${localEnv:HOME}${localEnv:USERPROFILE}/.config/opencode,target=/home/ubuntu/.config/opencode,type=bind"
+	],
+	"features": {
+		"ghcr.io/jsburckhardt/devcontainer-features/opencode:1": {}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cmake-tools",
+				"hars.CppSnippets",
+				"TheQtCompany.qt-cpp",
+				"davidbroetje.algorithm-mnemonics-vscode",
+				"birgersp.cpp-header-refactor",
+				"akiramiyakoda.cppincludeguard",
+				"dvratil.vscode-qtdoc",
+				"Anthropic.claude-code",
+				"amiralizadeh9480.cpp-helper",
+				"danielpinto8zz6.c-cpp-project-generator",
+				"llvm-vs-code-extensions.vscode-clangd"
+			]
+		}
+	}
+}
